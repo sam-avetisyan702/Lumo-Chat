@@ -10,13 +10,41 @@ export default function ChatRoom({
 }) {
   return (
     <div className="bg-[url('./background.png')] bg-cover bg-center bg-no-relative p-4 w-[100%] h-[100vh] flex justify-center">
-      <div className="p-5 max-w-[500px] mx-auto h-[550px] rounded-2xl flex flex-col bg-gray-50">
-        <header className="flex justify-between items-center mb-4 bg-white p-2 rounded-lg shadow-sm">
-          <img
-            src="./lumo-chat.png"
-            alt="Logo"
-            className="w-[100px] rounded-[30px] h-[100px] object-contain"
-          />
+      <div
+        className="p-5
+                  max-w-[500px]
+                  mx-auto
+                  h-[550px]
+                  rounded-3xl
+                  flex
+                  flex-col
+
+                  bg-white/10
+                  backdrop-blur-2xl
+                  border border-white/20
+                  shadow-[0_8px_40px_rgba(0,0,0,0.35)]
+
+                  relative
+                  overflow-hidden"
+      >
+        <header
+          className="flex
+                    justify-between
+                    items-center
+                    mb-4
+                    p-3
+                    rounded-2xl
+
+                    bg-white/20
+                    backdrop-blur-xl
+                    border border-white/20
+"
+        >
+          <h1
+            className="text-2xl font-bold text-white tracking-tight"
+          >
+            Lumo Chat
+          </h1>
           <button
             onClick={() => signOut(auth)}
             className="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition-colors text-sm font-medium"
@@ -25,9 +53,9 @@ export default function ChatRoom({
           </button>
         </header>
 
-        <p className="mb-4 text-gray-600 text-sm">
+        <p className="mb-4 text-white text-sm">
           Մուտք է գործել:{" "}
-          <span className="font-bold text-gray-900">{user.displayName}</span>
+          <span className="font-bold text-white">{user.displayName}</span>
         </p>
 
         <div className="h-[450px] overflow-y-auto bg-[#1a1a1a] p-4 rounded-2xl shadow-xl flex flex-col gap-3 border border-gray-800">
@@ -59,7 +87,6 @@ export default function ChatRoom({
           })}
         </div>
 
-        {/* Նամակ գրելու բաժին */}
         <form onSubmit={sendMessage} className="mt-4 flex gap-2">
           <input
             className="flex-1 p-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white shadow-sm transition-all"
