@@ -22,7 +22,7 @@ export default function LoginPage() {
           Lumo <span className="text-purple-600">Chat</span>
         </h1>
         <p className="text-gray-500 mb-8 text-sm leading-relaxed">
-          Բարի գալուստ: Մուտք գործեք՝ սկսելու համար ձեր շփումը ընկերների հետ:
+          Բարի գալուստ: Մուտք գործելու՝ համար օգտագործեք ձեր Google հաշիվը:
         </p>
         <button 
           onClick={login}
